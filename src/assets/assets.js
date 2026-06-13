@@ -1,27 +1,172 @@
-import profile from './profile.png';
-import search_icon from './search_icon.png';
-import B1 from './B1.webp';
-import favicon from './favicon.ico';
-import HD1 from './HD1.jpg';
-import HD2 from './HD2.webp';
-import HD3 from './HD3.webp';
-import HD4 from './HD4.webp';
-import LOGO from './LOGO.png';
-import cart from './cart.gif';
-import menu from './menu.png';
-import dropdown from './dropdown.png';
+import B1 from "./B1.webp";
+import bg2 from "./bg2.jpg";
+import bg3 from "./bg3.jpg";
+import bg4 from "./bg4.jpg";
+import bg5 from "./bg5.jpg";
+import bg6 from "./bg6.jpg";
+import bg7 from "./bg7.jpg";
+import cart from "./cart.gif";
+import dropdown from "./dropdown.png";
+import favicon from "./favicon.ico";
+import HD1 from "./HD1.jpg";
+import HD2 from "./HD2.webp";
+import HD3 from "./HD3.webp";
+import HD4 from "./HD4.webp";
+import LOGO from "./LOGO.png";
+import menu from "./menu.png";
+import profile from "./profile.png";
+import search_icon from "./search_icon.png";
 
 export const assets = {
-profile,
-search_icon,
-B1,
-favicon,
-HD1,
-HD2,
-HD3,
-HD4,
-LOGO,
-cart,
-menu,
-dropdown,
+  B1,
+  bg2,
+  bg3,
+  bg4,
+  bg5,
+  bg6,
+  bg7,
+  cart,
+  dropdown,
+  favicon,
+  HD1,
+  HD2,
+  HD3,
+  HD4,
+  LOGO,
+  menu,
+  profile,
+  search_icon,
 };
+
+export const products = [
+  {
+    _id: "aaaaa",
+    name: "Classic White Cotton T-Shirt",
+    description:
+      "Comfortable and breathable cotton t-shirt designed for everyday casual wear.",
+    price: 100,
+    image: [B1],
+    category: "Men",
+    subCategory: "Topwear",
+    sizes: ["S", "M", "L", "XL"],
+    date: 1716634345448,
+    bestseller: true,
+  },
+  {
+    _id: "aaaab",
+    name: "Women's Casual Summer Dress",
+    description:
+      "Lightweight and stylish summer dress made from soft premium fabric.",
+    price: 180,
+    image: [bg2],
+    category: "Women",
+    subCategory: "Dress",
+    sizes: ["S", "M", "L"],
+    date: 1716634345450,
+    bestseller: true,
+  },
+  {
+    _id: "aaaac",
+    name: "Men's Slim Fit Jeans",
+    description:
+      "Modern slim fit jeans with durable material and a comfortable feel.",
+    price: 250,
+    image: [bg3],
+    category: "Men",
+    subCategory: "Bottomwear",
+    sizes: ["M", "L", "XL"],
+    date: 1716634345455,
+    bestseller: false,
+  },
+  {
+    _id: "aaaad",
+    name: "Kids Printed Hoodie",
+    description:
+      "Warm and cozy hoodie featuring a trendy print for everyday use.",
+    price: 150,
+    image: [bg4],
+    category: "Kids",
+    subCategory: "Winterwear",
+    sizes: ["S", "M", "L"],
+    date: 1716634345460,
+    bestseller: true,
+  },
+  {
+    _id: "aaaae",
+    name: "Women's Fashion Jacket",
+    description:
+      "Elegant jacket with a modern cut suitable for casual and outdoor wear.",
+    price: 350,
+    image: [bg5],
+    category: "Women",
+    subCategory: "Winterwear",
+    sizes: ["S", "M", "L", "XL"],
+    date: 1716634345470,
+    bestseller: false,
+  },
+  {
+    _id: "aaaaf",
+    name: "Men's Sports T-Shirt",
+    description:
+      "Quick-dry sports t-shirt designed for workouts and active lifestyles.",
+    price: 120,
+    image: [bg6],
+    category: "Men",
+    subCategory: "Sportswear",
+    sizes: ["M", "L", "XL"],
+    date: 1716634345480,
+    bestseller: true,
+  },
+  {
+    _id: "aaaag",
+    name: "Girls Floral Top",
+    description:
+      "Cute floral patterned top made with soft and skin-friendly material.",
+    price: 110,
+    image: [bg7],
+    category: "Kids",
+    subCategory: "Topwear",
+    sizes: ["S", "M", "L"],
+    date: 1716634345490,
+    bestseller: false,
+  },
+  {
+    _id: "aaaah",
+    name: "Premium Cotton Shirt",
+    description:
+      "Formal and casual cotton shirt offering a clean and sophisticated look.",
+    price: 220,
+    image: [HD1],
+    category: "Men",
+    subCategory: "Topwear",
+    sizes: ["M", "L", "XL"],
+    date: 1716634345500,
+    bestseller: true,
+  },
+  {
+    _id: "aaaai",
+    name: "Women's Elegant Kurti",
+    description:
+      "Traditional and stylish kurti suitable for both casual and festive occasions.",
+    price: 270,
+    image: [HD2],
+    category: "Women",
+    subCategory: "Ethnic Wear",
+    sizes: ["S", "M", "L", "XL"],
+    date: 1716634345510,
+    bestseller: false,
+  },
+  {
+    _id: "aaaaj",
+    name: "Kids Casual Outfit Set",
+    description:
+      "Comfortable outfit set designed for kids with soft and durable fabric.",
+    price: 190,
+    image: [HD3, HD4],
+    category: "Kids",
+    subCategory: "Topwear",
+    sizes: ["S", "M", "L"],
+    date: 1716634345520,
+    bestseller: true,
+  },
+];
