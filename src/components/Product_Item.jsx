@@ -7,11 +7,11 @@ const Product_Item = ({ id, image, name, price }) => {
 
   return (
     <Link className="text-gray-700 cursor-pointer" to={`/product/${id}`}>
-      <div className="overflow-hidden">
+      <div className="overflow-hidden aspect-3/4">
         <img
-          className="hover:scale-110 transition ease-in-out"
+          className="w-full h-full object-cover hover:scale-110 transition ease-in-out"
           src={image[0]}
-          alt=""
+          alt={name}
         />
       </div>
 

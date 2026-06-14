@@ -50,7 +50,7 @@ export const products = [
     subCategory: "Topwear",
     sizes: ["S", "M", "L", "XL"],
     date: 1716634345448,
-    bestseller: true,
+    bestSeller: true,
   },
   {
     _id: "aaaab",
@@ -63,7 +63,7 @@ export const products = [
     subCategory: "Dress",
     sizes: ["S", "M", "L"],
     date: 1716634345450,
-    bestseller: true,
+    bestSeller: true,
   },
   {
     _id: "aaaac",
@@ -76,7 +76,7 @@ export const products = [
     subCategory: "Bottomwear",
     sizes: ["M", "L", "XL"],
     date: 1716634345455,
-    bestseller: false,
+    bestSeller: false,
   },
   {
     _id: "aaaad",
@@ -89,7 +89,7 @@ export const products = [
     subCategory: "Winterwear",
     sizes: ["S", "M", "L"],
     date: 1716634345460,
-    bestseller: true,
+    bestSeller: true,
   },
   {
     _id: "aaaae",
@@ -102,7 +102,7 @@ export const products = [
     subCategory: "Winterwear",
     sizes: ["S", "M", "L", "XL"],
     date: 1716634345470,
-    bestseller: false,
+    bestSeller: false,
   },
   {
     _id: "aaaaf",
@@ -115,7 +115,7 @@ export const products = [
     subCategory: "Sportswear",
     sizes: ["M", "L", "XL"],
     date: 1716634345480,
-    bestseller: true,
+    bestSeller: true,
   },
   {
     _id: "aaaag",
@@ -128,7 +128,7 @@ export const products = [
     subCategory: "Topwear",
     sizes: ["S", "M", "L"],
     date: 1716634345490,
-    bestseller: false,
+    bestSeller: false,
   },
   {
     _id: "aaaah",
@@ -141,7 +141,7 @@ export const products = [
     subCategory: "Topwear",
     sizes: ["M", "L", "XL"],
     date: 1716634345500,
-    bestseller: true,
+    bestSeller: true,
   },
   {
     _id: "aaaai",
@@ -154,7 +154,7 @@ export const products = [
     subCategory: "Ethnic Wear",
     sizes: ["S", "M", "L", "XL"],
     date: 1716634345510,
-    bestseller: false,
+    bestSeller: false,
   },
   {
     _id: "aaaaj",
@@ -167,6 +167,6 @@ export const products = [
     subCategory: "Topwear",
     sizes: ["S", "M", "L"],
     date: 1716634345520,
-    bestseller: true,
+    bestSeller: true,
   },
 ];
