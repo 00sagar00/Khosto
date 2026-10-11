@@ -17,6 +17,7 @@ import menu from "./menu.png";
 import profile from "./profile.png";
 import search_icon from "./search_icon.png";
 import exchange_icon from "./exchange_icon.png";
+import cross_icon from "./cross_icon.png";
 
 export const assets = {
   B1,
@@ -38,6 +39,7 @@ export const assets = {
   profile,
   search_icon,
   exchange_icon,
+  cross_icon,
 };
 
 export const products = [
