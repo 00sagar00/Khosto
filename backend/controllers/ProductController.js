@@ -83,7 +83,8 @@ const listProducts = async (req, res) => {
 // Function to remove product
 const deleteProduct = async (req, res) => {
   try {
-    await productModel.findByIdAndDelete(req.body.id);
+    const productId = req.params.id || req.body.id;
+    await productModel.findByIdAndDelete(productId);
     res.status(200).json({
       success: true,
       message: "Product deleted successfully",
