@@ -22,8 +22,7 @@ productRouter.post(
 );
 productRouter.get("/list", listProducts);
 productRouter.post("/remove", deleteProduct);
-productRouter.post("/delete/:id", deleteProduct);
-productRouter.post("/single", singleProduct);
-productRouter.post("/single/:id", singleProduct);
+productRouter.delete("/delete/:id", deleteProduct);
+productRouter.get("/single/:id", singleProduct);
 
 export default productRouter;
