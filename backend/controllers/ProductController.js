@@ -103,7 +103,8 @@ const deleteProduct = async (req, res) => {
 // Function for single product details
 const singleProduct = async (req, res) => {
   try {
-    const productId = req.params.id || req.body.productId;
+    const productId =
+      req.params.id || req.body.productId || req.query.productId;
 
     if (!mongoose.isValidObjectId(productId)) {
       return res.status(400).json({
